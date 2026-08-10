@@ -1,11 +1,20 @@
-# Algeria Quiz
+# 🇩🇿 Algeria & General Knowledge Quiz
 
-A Python quiz game made by Amir.
+A beginner-friendly Python quiz game featuring questions about **Algeria and general knowledge**.
 
-Features:
-- Multiple-choice questions
-- Randomized question order
-- Automatic scoring
-- Grade system (A-F)
+## What I Practiced
 
-Built with Python.
+- Python fundamentals
+- Variables and data types
+- Conditional statements
+- User input
+- Loops
+- Basic program logic
+
+## How It Works
+
+The game asks the player a series of questions and keeps track of their answers and score.
+
+## What I Learned
+
+This was one of my first projects in Python and helped me practice turning basic programming concepts into a working interactive program.
